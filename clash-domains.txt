@@ -9,6 +9,7 @@
 +.notebooklm.google
 +.notebooklm.google.com
 +.playstation.com
++.skillq.net
 +.slopalytics.com
 +.sony.com
 +.sonyentertainmentnetwork.com
@@ -17,3 +18,4 @@
 +.teenagemanual.com
 +.thefirmwarehub.com
 +.warbeacon.net
++.zkillboard.com
