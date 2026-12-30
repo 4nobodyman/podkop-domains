@@ -2,6 +2,7 @@
 +.baudgirl.com
 +.build.nvidia.com
 +.claudeusercontent.com
++.evemarketbrowser.com
 +.facetime.apple.com
 +.fm1-editor.com
 +.groove-os.com
