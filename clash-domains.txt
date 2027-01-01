@@ -3,6 +3,7 @@
 +.build.nvidia.com
 +.claudeusercontent.com
 +.evemarketbrowser.com
++.eveomarket.com
 +.facetime.apple.com
 +.fm1-editor.com
 +.groove-os.com
